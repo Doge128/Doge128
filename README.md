@@ -1,83 +1,35 @@
-<!-- header -->
-<div align="center">
+# hackshiz
 
-```
-██████╗  ██████╗  ██████╗ ███████╗
-██╔══██╗██╔═══██╗██╔════╝ ██╔════╝
-██║  ██║██║   ██║██║  ███╗█████╗  
-██║  ██║██║   ██║██║   ██║██╔══╝  
-██████╔╝╚██████╔╝╚██████╔╝███████╗
-╚═════╝  ╚═════╝  ╚═════╝ ╚══════╝
-```
+Cybersecurity student in Colorado. I build things, attack them, and write down what happened, including the parts that broke.
 
-### `whoami`
+**Focus:** wireless and RF, homelab security, AI agent security
+**Leaning toward:** security research and red teaming
+**Open to:** cybersecurity and IT internships
 
-**Doge/Hackshiz** · Cybersec learner · Mountian Lover · 
+[Portfolio](https://hackshiz.me) · [LinkedIn](https://www.linkedin.com/in/cj-v-504547329/) · [Instagram](https://instagram.com/hackshiz)
 
-> *Building things I can't afford to buy. Breaking things I built to learn why they work.*
-
-[![Instagram](https://img.shields.io/badge/@hackshiz-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/hackshiz)
-[![GitHub followers](https://img.shields.io/github/followers/Doge128?style=flat-square&color=00d4aa)](https://github.com/Doge128)
-
-</div>
-
----
-
-## 🔧 What I'm building
+## Start here
 
 | Project | What it is | Status |
 |---|---|---|
-| [**PiNAPPLE**](https://github.com/Doge128/PiNAPPLE) | DIY WiFi Pineapple clone on a Pi 4 — rogue AP, captive portal, Flask dashboard | 🟢 Active |
-| **ESP32 Captive Portal** | Educational captive portal on ESP32 for learning WiFi security | 🔨 In progress |
+| [AI agent security audit](https://hackshiz.me/writing/i-audited-my-own-ai-agent-and-found-a-path-from-prompt-injection-to-root/) | I audited my own AI agent and found a path from prompt injection to root | Write-up |
+| [Flock ALPR detector](https://hackshiz.me/projects/detecting-flock-alpr-cameras-with-an-esp32/) | ESP32 that passively listens for license plate cameras and alerts with an LED and buzzer | In development |
+| [PiNAPPLE](https://github.com/Doge128/PiNAPPLE) | Wi-Fi auditing dashboard on a Raspberry Pi 4, built to learn how rogue APs work | Learning project |
+| [Hooked](https://github.com/Doge128/hooked) | Phishing awareness training as a short, replayable game ([play it](https://doge128.github.io/hooked/)) | Playable prototype |
+| [Wardriving rig](https://hackshiz.me/projects/building-a-portable-wardriving-rig-around-a-cyberdeck/) | Kismet on a Hackberry Pi CM5, logging GPS-tagged Wi-Fi and BLE | Write-up |
+| [Homelab](https://hackshiz.me/projects/my-homelab-proxmox-a-pi-cluster-and-a-self-hosted-stack/) | Proxmox, a Pi cluster, and a self-hosted stack | Ongoing |
 
----
+## At a glance
 
-## 🧰 Gear
+| | |
+|---|---|
+| **Homelab** | Proxmox, Docker, Pi-hole, Tailscale, Cloudflare Tunnel |
+| **RF and wireless** | HackRF with PortaPack H4M, Flipper Zero, ESP32, Kismet |
+| **Field kit** | Hackberry Pi CM5 cyberdeck, Cardputer |
+| **Languages** | Python and Bash, still learning |
+| **Certs and classes** | AP Cybersecurity (4), studying for Network+ |
 
-```
-Hardware:
-├── Hackberry Pi CM5          # main cyberdeck
-├── Flipper Zero + WiFi Dev Board Pro (JCMK)
-├── HackRF H4M
-├── Cardputer 1.1
-├── O.MG Plug Elite
-├── ESP32s + Arduinos
-└── Raspberry Pi 4 (PiNAPPLE)
+## How I work
 
-Daily drivers:
-├── Fedora Linux (Laptop — Ryzen 5 5600H, RTX 1650)
-└── Windows 11 (Desktop — Ryzen 5 5600G, RX 6600, 32GB)
-```
-
----
-
-## 📡 Skills
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="36" height="36" title="Python"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="36" height="36" title="C++"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="36" height="36" title="Linux"/>
-<img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="36" height="36" title="Arduino"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="36" height="36" title="Bash"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="36" height="36" title="Flask"/>
-<img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" width="36" height="36" title="Blender"/>
-</p>
-
-**Concepts:** WiFi auditing · Rogue AP / Evil Twin · Captive portals · RF/SDR · Network recon · Pentesting fundamentals · CTF
-
----
-
-## 📊 Stats
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=doge128&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=doge128&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4aa" alt="Top Languages"/>
-</p>
-
----
-
-<div align="center">
-
-*Always ethical. Always learning. Always building.*
-
-</div>
+- I only test hardware and networks I own or have permission to test.
+- I use AI tools, mainly Claude Code, to help write code.
