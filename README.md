@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="hackshiz. A radio spectrum with four labeled peaks: my Jeep at 315 MHz, mesh radios at 915, planes at 1090, and everyone's Wi-Fi at 2437.">
+<img src="assets/banner.svg" width="100%" alt="hackshiz. A radio spectrum with four labeled peaks: car keys at 315 MHz, mesh radios at 915, planes at 1090, and everyone's Wi-Fi at 2437.">
 
 Hey, I'm hackshiz, a cybersecurity student in Colorado. I'm into wireless and RF, homelabs, and finding out how much I shouldn't have trusted my own code.
 
